@@ -1,0 +1,10 @@
+completed	success	설정: 테마 색 초록으로 변경 (#18)	Build and Push Image	main	push	46342781890	1m10s	2026-11-30T02:44:56Z
+completed	success	설정: 테마 색 초록으로 변경	Build and Push Image	config/theme-green	pull_request	46342685491	53s	2026-11-30T02:43:58Z
+completed	success	배포: 9275c4b (부제 프로젝트 이미지로 수정) (#17)	Build and Push Image	main	push	46342285565	1m16s	2026-11-30T02:40:04Z
+completed	success	배포: 9275c4b (부제 프로젝트 이미지로 수정)	Build and Push Image	ops/image-9275c4b	pull_request	46342145762	1m19s	2026-11-30T02:38:39Z
+completed	success	배포: 8bffc38 (#16)	Build and Push Image	main	push	46341827171	1m20s	2026-11-30T02:35:31Z
+completed	success	부제를 프로젝트로 변경 (#15)	Build and Push Image	main	push	46341794630	1m24s	2026-11-30T02:35:14Z
+completed	success	배포: 8bffc38	Build and Push Image	ops/image-8bffc38	pull_request	46341704317	1m2s	2026-11-30T02:34:24Z
+completed	success	부제를 프로젝트로 변경	Build and Push Image	feature/project-subtitle	pull_request	46341665206	1m8s	2026-11-30T02:34:00Z
+completed	success	배포: 508cb1f (CI/CD 제목 이미지로 수정) (#14)	Build and Push Image	main	push	46340268589	1m20s	2026-11-30T02:20:30Z
+completed	success	배포: 508cb1f (CI/CD 제목 이미지로 수정)	Build and Push Image	ops/image-508cb1f	pull_request	46340135889	1m10s	2026-11-30T02:19:15Z

@@ -1,0 +1,4 @@
+NAME        READY   UP-TO-DATE   AVAILABLE   AGE
+guestbook   2/2     2            2           27d
+guestbook   2/2     2            2           27d
+guestbook   2/2     2            2           27d

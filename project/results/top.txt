@@ -1,0 +1,4 @@
+NAME                         CPU(cores)   MEMORY(bytes)   
+guestbook-56b656f475-8wp6m   1m           27Mi            
+guestbook-56b656f475-dsg5j   1m           35Mi            
+redis-57d7f66958-xdfm9       5m           7Mi             
