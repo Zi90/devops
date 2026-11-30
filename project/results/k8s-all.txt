@@ -1,0 +1,27 @@
+NAME                             READY   STATUS    RESTARTS      AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+pod/guestbook-56b656f475-8wp6m   1/1     Running   0             5m13s   10.244.0.25   minikube   <none>           <none>
+pod/guestbook-56b656f475-dsg5j   1/1     Running   0             5m20s   10.244.0.24   minikube   <none>           <none>
+pod/redis-57d7f66958-xdfm9       1/1     Running   2 (34m ago)   20d     10.244.0.2    minikube   <none>           <none>
+
+NAME                 TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)        AGE   SELECTOR
+service/guestbook    NodePort    10.111.59.17    <none>        80:30080/TCP   27d   app=guestbook
+service/kubernetes   ClusterIP   10.96.0.1       <none>        443/TCP        34d   <none>
+service/redis        ClusterIP   10.102.237.66   <none>        6379/TCP       20d   app=redis
+
+NAME                        READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS   IMAGES                           SELECTOR
+deployment.apps/guestbook   2/2     2            2           27d   web          ghcr.io/zi90/guestbook:9275c4b   app=guestbook
+deployment.apps/redis       1/1     1            1           20d   redis        redis:7-alpine                   app=redis
+
+NAME                                   DESIRED   CURRENT   READY   AGE     CONTAINERS   IMAGES                           SELECTOR
+replicaset.apps/guestbook-56b656f475   2         2         2       5m20s   web          ghcr.io/zi90/guestbook:9275c4b   app=guestbook,pod-template-hash=56b656f475
+replicaset.apps/guestbook-5d8c5977b6   0         0         0       6d16h   web          ghcr.io/zi90/guestbook:2ebf1b7   app=guestbook,pod-template-hash=5d8c5977b6
+replicaset.apps/guestbook-6665d546cb   0         0         0       27d     web          ghcr.io/zi90/guestbook:v2        app=guestbook,pod-template-hash=6665d546cb
+replicaset.apps/guestbook-677d8957c4   0         0         0       28m     web          ghcr.io/zi90/guestbook:508cb1f   app=guestbook,pod-template-hash=677d8957c4
+replicaset.apps/guestbook-685d587999   0         0         0       20d     web          ghcr.io/zi90/guestbook:v2        app=guestbook,pod-template-hash=685d587999
+replicaset.apps/guestbook-6885bf889c   0         0         0       14m     web          ghcr.io/zi90/guestbook:8bffc38   app=guestbook,pod-template-hash=6885bf889c
+replicaset.apps/guestbook-6c74974458   0         0         0       16m     web          ghcr.io/zi90/guestbook:508cb1f   app=guestbook,pod-template-hash=6c74974458
+replicaset.apps/guestbook-757d56959b   0         0         0       29m     web          ghcr.io/zi90/guestbook:2ebf1b7   app=guestbook,pod-template-hash=757d56959b
+replicaset.apps/guestbook-7d5c8d65d7   0         0         0       11m     web          ghcr.io/zi90/guestbook:9275c4b   app=guestbook,pod-template-hash=7d5c8d65d7
+replicaset.apps/guestbook-7ff8589b87   0         0         0       27d     web          ghcr.io/zi90/guestbook:v3        app=guestbook,pod-template-hash=7ff8589b87
+replicaset.apps/guestbook-c56787579    0         0         0       20d     web          ghcr.io/zi90/guestbook:v2        app=guestbook,pod-template-hash=c56787579
+replicaset.apps/redis-57d7f66958       1         1         1       20d     redis        redis:7-alpine                   app=redis,pod-template-hash=57d7f66958
